@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Héctor Pérez — Portafolio Oficial | The Key to the Universe</title>
+  <meta name="description" content="Portafolio oficial de Héctor Pérez, guitarrista, tecladista y compositor venezolano. Integrante de Arkángel, Infestus, Banda ILLICH y The Electric Guitar Project." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-main: #050507;
+      --bg-card: #0a0a0f;
+      --bg-elevated: #101018;
+      --gold: #c89b3c;
+      --gold-light: #e0be6d;
+      --gold-dim: rgba(200, 155, 60, 0.28);
+      --gold-soft: rgba(200, 155, 60, 0.12);
+      --text-main: #f3f3f5;
+      --text-muted: #a6a6b3;
+      --border-subtle: rgba(255, 255, 255, 0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background-color: var(--bg-main);
+      background-image: radial-gradient(circle at 20% 10%, rgba(200, 155, 60, 0.08), transparent 38%), radial-gradient(circle at 80% 35%, rgba(160, 40, 40, 0.06), transparent 35%), radial-gradient(circle at 50% 80%, rgba(200, 155, 60, 0.05), transparent 40%);
+      color: var(--text-main); font-family: 'Inter', sans-serif; line-height: 1.65; overflow-x: hidden;
+    }
+    header { position: sticky; top: 0; z-index: 100; background: rgba(5, 5, 7, 0.88); backdrop-filter: blur(12px); border-bottom: 1px solid var(--gold-dim); }
+    .nav-wrap { max-width: 1160px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text-main); }
+    .brand-mark { width: 38px; height: 38px; border-radius: 50%; border: 1px solid var(--gold); display: grid; place-items: center; font-family: 'Cinzel', serif; font-weight: 700; font-size: 14px; color: var(--gold-light); background: radial-gradient(circle, rgba(200,155,60,0.2), transparent); flex-shrink: 0; }
+    .brand-name { font-family: 'Cinzel', serif; font-size: 16px; letter-spacing: 2.5px; font-weight: 700; color: #fff; }
+    nav { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+    nav a { text-decoration: none; color: var(--text-muted); font-size: 11px; letter-spacing: 1.8px; text-transform: uppercase; font-weight: 500; transition: color 0.2s ease; }
+    nav a:hover { color: var(--gold-light); }
+    .container { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+    section { padding: 76px 0; border-bottom: 1px solid var(--border-subtle); }
+    .kicker { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 2.4px; text-transform: uppercase; color: var(--gold); margin-bottom: 10px; display: block; }
+    h2 { font-family: 'Cinzel', serif; font-size: clamp(26px, 3.6vw, 38px); letter-spacing: 2px; color: #fff; margin-bottom: 18px; line-height: 1.25; }
+    p { color: #c9c9d4; font-size: 15px; margin-bottom: 14px; }
+    .btn-group { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 26px; }
+    .btn-group.left { justify-content: flex-start; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 24px; border-radius: 6px; text-decoration: none; font-size: 12px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; transition: all 0.22s ease; cursor: pointer; }
+    .btn-gold { background: linear-gradient(135deg, var(--gold-light), var(--gold)); color: #050507; border: 1px solid var(--gold-light); }
+    .btn-gold:hover { filter: brightness(1.08); transform: translateY(-1px); }
+    .btn-outline { background: transparent; color: var(--gold-light); border: 1px solid var(--gold); }
+    .btn-outline:hover { background: var(--gold-soft); transform: translateY(-1px); }
+    .photo-slot { border: 1px dashed var(--gold-dim); background: linear-gradient(160deg, rgba(200,155,60,0.06), rgba(10,10,15,0.92)); border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 24px; min-height: 260px; color: var(--text-muted); position: relative; overflow: hidden; }
+    .photo-slot strong { font-family: 'Cinzel', serif; color: var(--gold-light); font-size: 14px; letter-spacing: 1.5px; margin-bottom: 6px; }
+    .photo-slot span { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #8f8fa0; }
+    .photo-slot img { width: 100%; height: 100%; object-fit: cover; border-radius: 10px; display: block; }
+    .hero { text-align: center; padding: 90px 0 82px; border-bottom: 1px solid var(--gold-dim); }
+    .hero-emblem { width: 150px; height: 150px; margin: 0 auto 28px; border-radius: 50%; border: 1px solid var(--gold); box-shadow: 0 0 40px rgba(200, 155, 60, 0.18); display: flex; flex-direction: column; align-items: center; justify-content: center; background: radial-gradient(circle, rgba(200,155,60,0.16), #07070c 72%); padding: 12px; }
+    .hero-emblem span { font-family: 'Cinzel', serif; color: var(--gold-light); font-size: 13px; letter-spacing: 2px; }
+    .hero-emblem small { font-family: 'JetBrains Mono', monospace; font-size: 9px; color: #9e9eb0; margin-top: 6px; }
+    .hero h1 { font-family: 'Cinzel', serif; font-size: clamp(38px, 6.2vw, 66px); letter-spacing: 6px; color: #fff; margin-bottom: 12px; font-weight: 700; }
+    .hero-sub { font-size: 13px; letter-spacing: 3.5px; text-transform: uppercase; color: var(--gold-light); font-weight: 500; }
+    .grid-2 { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 34px; align-items: start; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 22px; }
+    .grid-projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 26px; }
+    .grid-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 26px; }
+    .card { background: var(--bg-card); border: 1px solid var(--gold-dim); border-radius: 12px; overflow: hidden; }
+    .card-pad { padding: 22px; }
+    .card-header { display: flex; justify-content: space-between; align-items: center; padding: 15px 20px; border-bottom: 1px solid var(--gold-dim); background: var(--bg-elevated); }
+    .card-header h3 { font-family: 'Cinzel', serif; font-size: 14px; letter-spacing: 2px; color: var(--gold-light); }
+    .card-header span { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--text-muted); }
+    .lineup-row { display: flex; justify-content: space-between; align-items: center; padding: 13px 20px; border-bottom: 1px solid rgba(255, 255, 255, 0.06); gap: 12px; }
+    .lineup-row:last-child { border-bottom: none; }
+    .lineup-name { font-weight: 600; font-size: 14px; color: #fff; }
+    .lineup-role { font-size: 12px; color: var(--text-muted); text-align: right; }
+    .lineup-row.highlight { background: linear-gradient(90deg, rgba(200, 155, 60, 0.2), transparent); border-left: 3px solid var(--gold); }
+    .lineup-row.highlight .lineup-name, .lineup-row.highlight .lineup-role { color: var(--gold-light); }
+    .mini-box { background: var(--bg-card); border: 1px solid var(--gold-dim); border-radius: 10px; padding: 16px 18px; }
+    .mini-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 1.8px; text-transform: uppercase; color: var(--gold); margin-bottom: 6px; }
+    .mini-value { font-size: 14px; font-weight: 600; color: #fff; }
+    .track-row { display: flex; justify-content: space-between; align-items: center; padding: 11px 20px; border-bottom: 1px solid rgba(255, 255, 255, 0.06); font-size: 13px; }
+    .track-row:last-child { border-bottom: none; }
+    .track-num { font-family: 'JetBrains Mono', monospace; color: var(--gold); margin-right: 12px; font-weight: 600; }
+    .track-tag { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--text-muted); letter-spacing: 1px; }
+    .track-tag.star { color: var(--gold-light); font-weight: 600; }
+    .project-card { background: var(--bg-card); border: 1px solid var(--gold-dim); border-radius: 12px; padding: 22px; display: flex; flex-direction: column; gap: 10px; transition: transform 0.2s ease, border-color 0.2s ease; }
+    .project-card:hover { transform: translateY(-3px); border-color: var(--gold-light); }
+    .project-card h3 { font-family: 'Cinzel', serif; font-size: 18px; color: var(--gold-light); }
+    .project-meta { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--gold); text-transform: uppercase; letter-spacing: 1.2px; }
+    .project-card p { font-size: 13.5px; margin-bottom: 0; }
+    .badge { display: inline-block; border: 1px solid var(--gold); background: var(--gold-soft); color: var(--gold-light); font-family: 'JetBrains Mono', monospace; font-size: 11px; padding: 4px 10px; border-radius: 999px; margin-bottom: 14px; }
+    .gallery-item { min-height: 200px; cursor: pointer; transition: border-color 0.2s ease; }
+    .gallery-item:hover { border-color: var(--gold-light); }
+    footer { padding: 48px 0 38px; text-align: center; color: var(--text-muted); font-size: 12px; letter-spacing: 1.4px; }
+    .footer-links { margin: 14px 0 22px; display: flex; justify-content: center; flex-wrap: wrap; gap: 20px; }
+    .footer-links a { color: var(--gold-light); text-decoration: none; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 1.5px; }
+    .footer-links a:hover { text-decoration: underline; }
+    @media (max-width: 860px) { .grid-2 { grid-template-columns: 1fr; } .nav-wrap { flex-direction: column; align-items: center; } nav { justify-content: center; gap: 12px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="#inicio"><div class="brand-mark">HP</div><div class="brand-name">HÉCTOR PÉREZ</div></a>
+      <nav><a href="#inicio">Inicio</a><a href="#arkangel">Arkángel</a><a href="#biografia">Biografía</a><a href="#album">Álbum</a><a href="#proyectos">Proyectos</a><a href="#galeria">Galería</a><a href="#contacto">Contacto</a></nav>
+    </div>
+  </header>
+  <section id="inicio" class="hero"><div class="container">
+    <div class="hero-emblem"><span>LOGO HP</span><small>logo-hp.png</small></div>
+    <span class="kicker">Portafolio Oficial</span><h1>HÉCTOR PÉREZ</h1><div class="hero-sub">Guitarrista · Tecladista · Compositor</div>
+    <div class="btn-group"><a class="btn btn-gold" href="https://open.spotify.com/artist/5XN39ahsfidH9QxLsiX30G" target="_blank" rel="noopener">Escuchar en Spotify</a><a class="btn btn-outline" href="#biografia">Conocer más</a></div>
+  </div></section>
+  <section id="arkangel"><div class="container">
+    <div class="badge">Noticia Oficial · 18 de Diciembre de 2026</div><h2>ARKANGEL PRESENTA A SU SEXTO INTEGRANTE: HÉCTOR PÉREZ</h2>
+    <div class="grid-2"><div>
+      <p>Con <strong>46 años de historia</strong> en el heavy metal venezolano, la legendaria banda <strong>Arkángel</strong> anuncia oficialmente la incorporación de <strong>Héctor Pérez</strong> como su sexto integrante en los <strong>teclados y tercera guitarra</strong>.</p>
+      <p>Además de su participación en vivo, Héctor forma parte de las sesiones de estudio para la próxima producción discográfica de la banda proyectada para <strong>2027</strong>.</p>
+      <div class="photo-slot" style="margin-top: 22px;"><strong>ESPACIO PARA LOGO O FOTO DE ARKÁNGEL</strong><span>Archivo sugerido: arkangel-logo.jpg o arkangel-foto.jpg</span></div>
+    </div><div class="card">
+      <div class="card-header"><h3>ALINEACIÓN OFICIAL</h3><span>Heavy Metal · VE</span></div>
+      <div class="lineup-row"><span class="lineup-name">Douglas Illich Rodríguez</span><span class="lineup-role">Voz principal</span></div>
+      <div class="lineup-row"><span class="lineup-name">Giancarlo Picozzi</span><span class="lineup-role">Guitarras y voces</span></div>
+      <div class="lineup-row"><span class="lineup-name">Nicolás "Tato" Barrera</span><span class="lineup-role">Guitarras y voces</span></div>
+      <div class="lineup-row"><span class="lineup-name">Elio Díaz</span><span class="lineup-role">Bajo y voces</span></div>
+      <div class="lineup-row"><span class="lineup-name">Giorgio Picozzi</span><span class="lineup-role">Batería y arreglos</span></div>
+      <div class="lineup-row highlight"><span class="lineup-name">Héctor Pérez</span><span class="lineup-role">Teclados · 3era Guitarra</span></div>
+    </div></div>
+  </div></section>
+  <section id="biografia"><div class="container">
+    <span class="kicker">01 // Orígenes &amp; Esencia</span><h2>BIOGRAFÍA &amp; TRAYECTORIA</h2><div class="grid-2">
+      <div class="photo-slot" style="min-height: 360px;"><strong>ESPACIO PARA RETRATO PRINCIPAL</strong><span>Acarigua, Portuguesa · 11 · 09 · 1986 (hector-retrato.jpg)</span></div>
+      <div>
+        <p><strong>Héctor Pérez</strong> es un músico multi-instrumentista y compositor venezolano nacido en <strong>Acarigua, Estado Portuguesa</strong> (11 de septiembre de 1986). Desde temprana edad mostró una profunda pasión por la música, iniciándose en la guitarra a los <strong>16 años</strong>.</p>
+        <p>Se formó en <strong>guitarra clásica</strong> en la <em>Casa de la Cultura Carlos Gauna</em> y en <strong>guitarra eléctrica</strong> en el <em>Instituto de Música de la Iglesia Peña de Horeb</em>. Sus primeras agrupaciones formales fueron <strong>Eclectika</strong>, <strong>Ego Líquido</strong>, <strong>Dchalinos</strong> y <strong>Mentes Subliminales</strong>.</p>
+        <p>Actualmente combina su proyecto solista instrumental con su participación en <strong>Arkángel</strong>, <strong>Infestus</strong> y <strong>Banda ILLICH</strong>. Además, co-produce la revista digital <strong>Rock en vivo</strong> junto a <em>Crepúsculo del Rock</em>, y ha impartido clínicas y conversatorios como <em>"Del Traste al Máster"</em> (Rainbow Hall, Barquisimeto) y <em>"El Mundo en 6 Cuerdas"</em>.</p>
+        <div class="grid-3"><div class="mini-box"><div class="mini-label">Roles</div><div class="mini-value">Guitarra · Teclados</div></div><div class="mini-box"><div class="mini-label">Producción</div><div class="mini-value">Grabación y Edición</div></div><div class="mini-box"><div class="mini-label">Origen</div><div class="mini-value">Acarigua, Venezuela</div></div></div>
+      </div>
+    </div>
+  </div></section>
+  <section id="album"><div class="container">
+    <span class="kicker">02 // Obra Conceptual</span><h2>THE KEY TO THE UNIVERSE</h2><div class="grid-2"><div>
+      <div class="photo-slot" style="min-height: 290px; margin-bottom: 20px;"><strong>PORTADA: THE KEY TO THE UNIVERSE (2023)</strong><span>Archivo sugerido: portada-album.jpg</span></div>
+      <p>Álbum conceptual de <strong>9 temas instrumentales</strong> interconectados tanto en lo musical como en su narrativa visual. Los lanzamientos han seguido un orden no lineal: <strong>Track 3 de 9</strong> (finales de 2023), <strong>Track 6 de 9</strong> (2024) y <strong>Track 9 de 9</strong> en promoción.</p>
+      <p>En paralelo, publicó <strong>SONGS OF A CROSSROADS (Febrero 2024)</strong>, un álbum instrumental inspirado en la leyenda del guitarrista <em>Robert Johnson</em>, recorriendo pasajes oscuros, melódicos y rítmicos.</p>
+      <div class="btn-group left"><a class="btn btn-gold" href="https://open.spotify.com/artist/5XN39ahsfidH9QxLsiX30G" target="_blank" rel="noopener">Spotify</a><a class="btn btn-outline" href="https://beacons.ai/hectorperezhoficial" target="_blank" rel="noopener">Beacons</a></div>
+    </div><div class="card">
+      <div class="card-header"><h3>TRACKLIST OFICIAL</h3><span>9 Pistas · Instrumental</span></div>
+      <div class="track-row"><div><span class="track-num">01</span>Track 1 de 9</div><span class="track-tag">INSTRUMENTAL</span></div>
+      <div class="track-row"><div><span class="track-num">02</span>Track 2 de 9</div><span class="track-tag">INSTRUMENTAL</span></div>
+      <div class="track-row"><div><span class="track-num">03</span>Track 3 de 9</div><span class="track-tag star">SENCILLO ★</span></div>
+      <div class="track-row"><div><span class="track-num">04</span>Track 4 de 9</div><span class="track-tag">INSTRUMENTAL</span></div>
+      <div class="track-row"><div><span class="track-num">05</span>Track 5 de 9</div><span class="track-tag">INSTRUMENTAL</span></div>
+      <div class="track-row"><div><span class="track-num">06</span>Track 6 de 9</div><span class="track-tag star">SENCILLO ★</span></div>
+      <div class="track-row"><div><span class="track-num">07</span>Track 7 de 9</div><span class="track-tag">INSTRUMENTAL</span></div>
+      <div class="track-row"><div><span class="track-num">08</span>Track 8 de 9</div><span class="track-tag">INSTRUMENTAL</span></div>
+      <div class="track-row"><div><span class="track-num">09</span>Track 9 de 9</div><span class="track-tag star">SENCILLO ★</span></div>
+    </div></div>
+  </div></section>
+  <section id="proyectos"><div class="container">
+    <span class="kicker">03 // Agrupaciones &amp; Labor</span><h2>PROYECTOS MUSICALES</h2><div class="grid-projects">
+      <div class="project-card"><div class="project-meta">Solista Instrumental · Desde 2023</div><h3>The Electric Guitar Project</h3><p>Propuesta de guitarra eléctrica instrumental fundada en Acarigua. Alineación: <strong>Héctor Pérez</strong> (Guitarra líder), <strong>Alfredo Herrera</strong> (Guitarra rítmica), <strong>Víctor León</strong> (Bajo) y <strong>José Lombano</strong> (Batería).</p></div>
+      <div class="project-card"><div class="project-meta">Gothic Metal · Premios Melomaniac</div><h3>Infestus</h3><p>Banda originaria de Acarigua (1997). Álbum <em>Dresses Of Darkness</em> (2017) y ganadores del <strong>Mejor EP del año 2022</strong>. Héctor ganó el <strong>Premio Melomaniac 2025</strong> (10ma edición) como <strong>Mejor Tecladista</strong> tras su nominación en 2023.</p></div>
+      <div class="project-card"><div class="project-meta">Power Metal · Teclados en vivo</div><h3>Banda ILLICH</h3><p>Formada en Barquisimeto en 2024 por Douglas Illich. Alineación: <strong>Douglas Illich</strong> (Voz), <strong>Gilmer Meléndez</strong> (Guitarra), <strong>Xavier Catejón</strong> (Bajo), <strong>Héctor Pérez</strong> (Teclado) y <strong>Luis Cordero</strong> (Batería).</p></div>
+      <div class="project-card"><div class="project-meta">Gira Nacional · Duo</div><h3>2 Guitarras Eléctricas X Venezuela</h3><p>Proyecto colaborativo de guitarra eléctrica instrumental concebido para recorrer escenarios de distintas ciudades de Venezuela con una banda en común.</p></div>
+    </div>
+  </div></section>
+  <section id="galeria"><div class="container">
+    <span class="kicker">04 // Escenario &amp; Reconocimientos</span><h2>GALERÍA</h2><p>Espacios listos para reemplazar por tus fotografías reales editando los comentarios en el archivo <code>index.html</code>.</p>
+    <div class="grid-gallery"><div class="photo-slot gallery-item"><strong>PREMIO MELOMANIAC 2025</strong><span>galeria-1.jpg</span></div><div class="photo-slot gallery-item"><strong>EN VIVO CON INFESTUS</strong><span>galeria-2.jpg</span></div><div class="photo-slot gallery-item"><strong>BANDA ILLICH EN VIVO</strong><span>galeria-3.jpg</span></div><div class="photo-slot gallery-item"><strong>TOUR 2 GUITARRAS ELÉCTRICAS</strong><span>galeria-4.jpg</span></div></div>
+  </div></section>
+  <section id="contacto" style="border-bottom: none;"><div class="container" style="text-align: center;">
+    <span class="kicker">05 // Conecta</span><h2>CONTACTO &amp; REDES OFICIALES</h2><p style="max-width: 600px; margin: 0 auto;">Disponible para presentaciones en vivo, grabaciones de sesión, clínicas de guitarra eléctrica y colaboraciones musicales.</p>
+    <div class="btn-group"><a class="btn btn-gold" href="https://open.spotify.com/artist/5XN39ahsfidH9QxLsiX30G" target="_blank" rel="noopener">Spotify</a><a class="btn btn-outline" href="https://beacons.ai/hectorperezhoficial" target="_blank" rel="noopener">Beacons</a><a class="btn btn-outline" href="https://instagram.com/hectorperezhoficial" target="_blank" rel="noopener">Instagram @hectorperezhoficial</a></div>
+  </div></section>
+  <footer><div class="container">
+    <div>© 2026 HÉCTOR PÉREZ — THE KEY TO THE UNIVERSE. TODOS LOS DERECHOS RESERVADOS.</div>
+    <div class="footer-links"><a href="https://open.spotify.com/artist/5XN39ahsfidH9QxLsiX30G" target="_blank" rel="noopener">SPOTIFY</a><a href="https://beacons.ai/hectorperezhoficial" target="_blank" rel="noopener">BEACONS</a><a href="https://instagram.com/hectorperezhoficial" target="_blank" rel="noopener">INSTAGRAM</a></div>
+    <div style="font-size: 11px; color: #6c6c7a;">hectorperez.com · Acarigua, Portuguesa, Venezuela</div>
+  </div></footer>
+</body>
+</html>
